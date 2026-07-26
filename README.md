@@ -157,7 +157,7 @@ Akbar V A
 
 GitHub: https://github.com/akbar-va
 
-LinkedIn: https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/
+LinkedIn: https://www.linkedin.com/in/akbarva
 
 ---
 
