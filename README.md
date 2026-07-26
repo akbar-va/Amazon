@@ -153,9 +153,9 @@ Through this project, I learned:
 
 ## 👨‍💻 Author
 
-**Akbar Official**
+Akbar V A
 
-GitHub: https://github.com/YOUR_GITHUB_USERNAME
+GitHub: https://github.com/akbar-va
 
 LinkedIn: https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/
 
